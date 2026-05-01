@@ -1,5 +1,4 @@
 import img1 from '../../assets/images/05.JPG'
-import img2 from '../../assets/images/06.JPG'
 
 import { Link, NavLink } from 'react-router-dom'
 import bg from '../../assets/images/kurseong.png';
