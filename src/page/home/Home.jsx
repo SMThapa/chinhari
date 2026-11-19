@@ -2,17 +2,21 @@ import img1 from '../../assets/images/05.JPG'
 
 import { Link, NavLink } from 'react-router-dom'
 import bg from '../../assets/images/kurseong.png';
+import logo from '../../assets/images/logo.png';
 
 export const Home = () => {
     return (
-        <div className="home container">
+        <div className="home">
             <div className="hero">
                 <div className="hero-bg">
                     <img src={bg} alt="" />
                 </div>
                 <div className="hero-contents">
                     <div className="hero-left">
-                        <div className="hero-title"><span>Project</span>Chinhari</div>
+                        <div className='logo'>
+                            <img src={logo} alt="" />
+                            <div className="hero-title"><span>Project</span>Chinhari</div>
+                        </div>
                         <div className="middle-section">
                             {/* <img src={img1} alt="" className='middle-image' /> */}
                             <h1>Preserving history, culture and the spirit of <span>Gorkha</span> bravery.</h1>
@@ -31,20 +35,20 @@ export const Home = () => {
                             </div>
 
                             <div className="card-group">
-                                <Link>
+                                <Link to={'/article/on-the-question-of-the-indian-gorkhas?'}>
                                     <div className="article-card">
                                         <div className="article-type">Warriors</div>
-                                        <div className="card-title">The oath of the kukri blade</div>
-                                        <div className="eyebrow-line"></div>
-                                        <p>The legend of Gorkha soldiers and the blade that defined a people's honor across two world wars</p>
-                                    </div>
-                                </Link>
-                                <Link>
-                                    <div className="article-card">
-                                        <div className="article-type">Culture</div>
-                                        <div className="card-title">Festivals of the Gorkha hills</div>
+                                        <div className="card-title">On the Question of the Indian Gorkhas?</div>
                                         <div className="eyebrow-line"></div>
                                         <p>Dashain, Tihar, and the sacred rites that have bound Gorkha communities for centuries.</p>
+                                    </div>
+                                </Link>
+                                <Link to={'/article/story-of-norkit-lepcha-and-her-60-years-of-toil'}>
+                                    <div className="article-card">
+                                        <div className="article-type">Culture</div>
+                                        <div className="card-title">Story of Norkit Lepcha and Her 60 Years of Toil</div>
+                                        <div className="eyebrow-line"></div>
+                                        <p>The legend of Gorkha soldiers and the blade that defined a people's honor across two world wars</p>
                                     </div>
                                 </Link>
                             </div>
