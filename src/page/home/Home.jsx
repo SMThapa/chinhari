@@ -40,7 +40,8 @@ export const Home = () => {
                                         <div className="article-type">Warriors</div>
                                         <div className="card-title">On the Question of the Indian Gorkhas?</div>
                                         <div className="eyebrow-line"></div>
-                                        <p>Dashain, Tihar, and the sacred rites that have bound Gorkha communities for centuries.</p>
+                                        {/* <p>The legend of Gorkha soldiers and the blade that defined a people's honor across two world wars</p> */}
+
                                     </div>
                                 </Link>
                                 <Link to={'/article/story-of-norkit-lepcha-and-her-60-years-of-toil'}>
@@ -48,7 +49,7 @@ export const Home = () => {
                                         <div className="article-type">Culture</div>
                                         <div className="card-title">Story of Norkit Lepcha and Her 60 Years of Toil</div>
                                         <div className="eyebrow-line"></div>
-                                        <p>The legend of Gorkha soldiers and the blade that defined a people's honor across two world wars</p>
+                                        {/* <p>Dashain, Tihar, and the sacred rites that have bound Gorkha communities for centuries.</p> */}
                                     </div>
                                 </Link>
                             </div>
