@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react'
 import { useLocation } from 'react-router-dom'
-import { Link } from 'react-router-dom';
+import { Link, NavLink } from 'react-router-dom';
 import logo from '../assets/images/logo.png';
 
 export const Header = () => {
@@ -20,7 +20,15 @@ export const Header = () => {
                         <img src={logo} alt="" />
                     </div>
                 </Link>
-                <div className="hamburger">button</div>
+                <div className="menu">
+                    <div className="menu-list">
+                        <NavLink to={'/'}>Home</NavLink>
+                        <NavLink to={'/'}>View Articles</NavLink>
+                        <NavLink to={'/'}>check gallery</NavLink>
+                        <NavLink to={'/'}>about us</NavLink>
+                    </div>
+                </div>
+                {/* <div className="hamburger">button</div> */}
             </div>
         </nav>
     )

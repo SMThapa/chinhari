@@ -13,7 +13,9 @@ nav {
     height: 80px;
     padding: 0 20px;
 
-    background: var(--bg);
+    z-index: 20;
+
+    // background: var(--bg);
 
     a {
         margin: 0;
@@ -33,13 +35,32 @@ nav {
         opacity: 0;
     }
 
+    .menu {
+        .menu-list {
+            a {
+                text-transform: uppercase;
+                font-weight: 500;
+                font-size: .9rem;
+                transition: all .3s ease-in-out;
+
+                &:hover {
+                    color: var(--primary);
+                }
+
+                &.active span {
+                    color: var(--primary);
+                }
+            }
+        }
+    }
+
     &.show-header {
         .logo {
             opacity: 1;
 
             img {
-                height: 80px;
-                width: 80px;
+                height: 65px;
+                width: 65px;
             }
         }
     }
@@ -47,6 +68,7 @@ nav {
 
     @media (max-width: 500px) {
         padding: 0 10px;
+        height: 70px;
 
 
         &.show-header {
@@ -54,8 +76,8 @@ nav {
                 opacity: 1;
 
                 img {
-                    height: 65px;
-                    width: 65px;
+                    height: 45px;
+                    width: 45px;
                 }
             }
         }

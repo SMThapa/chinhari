@@ -14,8 +14,8 @@ export const Home = () => {
                 <div className="hero-contents">
                     <div className="hero-left">
                         <div className='logo'>
+                            <div className="hero-title "><span>Project</span>Chinhari</div>
                             <img src={logo} alt="" />
-                            <div className="hero-title"><span>Project</span>Chinhari</div>
                         </div>
                         <div className="middle-section">
                             {/* <img src={img1} alt="" className='middle-image' /> */}
@@ -40,7 +40,7 @@ export const Home = () => {
                                         <div className="article-type">Warriors</div>
                                         <div className="card-title">On the Question of the Indian Gorkhas?</div>
                                         <div className="eyebrow-line"></div>
-                                        {/* <p>The legend of Gorkha soldiers and the blade that defined a people's honor across two world wars</p> */}
+                                        <p>Exploring the history, citizenship, and cultural identity of Indian Gorkhas and their quest for recognition.</p>
 
                                     </div>
                                 </Link>
@@ -49,7 +49,7 @@ export const Home = () => {
                                         <div className="article-type">Culture</div>
                                         <div className="card-title">Story of Norkit Lepcha and Her 60 Years of Toil</div>
                                         <div className="eyebrow-line"></div>
-                                        {/* <p>Dashain, Tihar, and the sacred rites that have bound Gorkha communities for centuries.</p> */}
+                                        <p>Stories of resilience, sacrifice, kindness, and forgotten lives that preserve Pachyeng’s history, identity, and heritage.</p>
                                     </div>
                                 </Link>
                             </div>
@@ -60,7 +60,6 @@ export const Home = () => {
                         <Link to={'#'} data-hover='View Articles'><span>View Articles</span></Link>
                         <Link to={'#'} data-hover='Check Gallery'><span>Check Gallery</span></Link>
                         <Link to={'#'} data-hover='About Us'><span>About Us</span></Link>
-                        {/* <Link to={'#'} data-hover='Articles'><span>Articles</span></Link> */}
                     </div>
                     <div className="hero-right">
                         <img src={img1} alt="" />

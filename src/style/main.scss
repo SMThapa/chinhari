@@ -167,7 +167,7 @@ h3 {
 
     img {
         height: 100px;
-        width: 100px;
+        width: 98px;
     }
 
     @media (max-width: 500px) {
@@ -181,10 +181,53 @@ h3 {
 }
 
 .container {
-    margin-top: 80px;
+    position: relative;
     padding: 25px;
+    padding-top: 80px;
+    z-index: 10;
 
     @media (width < 1000px) {
         padding: 12px;
+
+        .bg-image {
+            img {
+                object-position: 25% 0%;
+            }
+        }
+
+        .hero-contents {
+
+            grid-template-columns: 1fr;
+            padding: 12px;
+
+            .hero-middle,
+            .hero-right {
+                display: none;
+            }
+        }
+    }
+
+    @media (max-width:500px) {
+        padding-top: 80px;
+    }
+}
+
+.bg-img {
+    position: fixed;
+    opacity: .1;
+    overflow: hidden;
+    height: 100%;
+    width: 100%;
+    z-index: 1;
+
+    img {
+        object-fit: cover;
+    }
+
+
+    @media (width < 1000px) {
+        img {
+            object-position: 25% 0%;
+        }
     }
 }

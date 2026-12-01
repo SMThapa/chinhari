@@ -55,13 +55,17 @@
                 }
 
                 .bottom-section {
+                    height: 180px;
+
                     .card-group {
+                        width: 100%;
                         display: grid;
                         grid-template-columns: 1fr 1fr;
                         gap: 15px;
 
                         .article-card {
-                            width: fit-content;
+                            height: 100%;
+                            width: 100%;
                             padding: 8px 0px 6px 12px;
                             border-left: 1px solid #5a4a38;
 
@@ -104,6 +108,7 @@
 
                             &:hover {
                                 background: #d4cfc4;
+                                border-left: 1px solid #d4cfc4;
                             }
 
                             @media (width < 600px) {
