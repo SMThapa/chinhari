@@ -102,6 +102,13 @@
                                 line-height: 1.65;
                                 color: var(--text);
                                 margin: 0;
+
+                                display: -webkit-box;
+                                -webkit-box-orient: vertical;
+                                -webkit-line-clamp: 2;
+                                /* number of lines */
+                                line-clamp: 2;
+                                overflow: hidden;
                             }
 
                             transition: all .25s ease-in-out;

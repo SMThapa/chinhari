@@ -14,8 +14,9 @@ export const Home = () => {
                 <div className="hero-contents">
                     <div className="hero-left">
                         <div className='logo'>
-                            <div className="hero-title "><span>Project</span>Chinhari</div>
                             <img src={logo} alt="" />
+                            <div className="hero-title "><span>Project</span>Chinhari</div>
+
                         </div>
                         <div className="middle-section">
                             {/* <img src={img1} alt="" className='middle-image' /> */}

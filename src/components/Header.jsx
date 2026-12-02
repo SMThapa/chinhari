@@ -1,34 +1,31 @@
-import React, { useEffect, useState } from 'react'
-import { useLocation } from 'react-router-dom'
-import { Link, NavLink } from 'react-router-dom';
-import logo from '../assets/images/logo.png';
+import { useLocation, Link, NavLink } from 'react-router-dom'
+import logo from '../assets/images/logo.png'
+import { RxHamburgerMenu } from "react-icons/rx";
 
 export const Header = () => {
-
     const location = useLocation()
-    const [show, setShow] = useState(true)
-
-    useEffect(() => {
-        setShow(location.pathname !== '/')
-    }, [location.pathname])
+    const show = location.pathname !== '/'
+    console.log(show)
 
     return (
         <nav className={show ? 'show-header' : 'hide-header'}>
             <div className="nav">
                 <Link to="/">
                     <div className="logo">
-                        <img src={logo} alt="" />
+                        <img src={logo} alt="Logo" />
                     </div>
                 </Link>
                 <div className="menu">
-                    <div className="menu-list">
-                        <NavLink to={'/'}>Home</NavLink>
-                        <NavLink to={'/'}>View Articles</NavLink>
-                        <NavLink to={'/'}>check gallery</NavLink>
-                        <NavLink to={'/'}>about us</NavLink>
+                    <div className="menu-list SMN_effect-31">
+                        <NavLink to="/" data-hover="Home"><span>Home</span></NavLink>
+                        <Link to="#" data-hover="View Articles"><span>View Articles</span></Link>
+                        <Link to="#" data-hover="Check Gallery"><span>Check Gallery</span></Link>
+                        <Link to="#" data-hover="About Us"><span>About Us</span></Link>
                     </div>
                 </div>
-                {/* <div className="hamburger">button</div> */}
+                <div className="hamburger-menu">
+                    <div className="hamburger"><RxHamburgerMenu /></div>
+                </div>
             </div>
         </nav>
     )

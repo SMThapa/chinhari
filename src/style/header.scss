@@ -37,6 +37,9 @@ nav {
 
     .menu {
         .menu-list {
+            display: flex;
+            gap: 25px;
+
             a {
                 text-transform: uppercase;
                 font-weight: 500;
@@ -65,11 +68,21 @@ nav {
         }
     }
 
+    .hamburger-menu {
+        display: none;
+    }
 
     @media (max-width: 500px) {
         padding: 0 10px;
         height: 70px;
 
+        .hamburger-menu {
+            display: initial;
+        }
+
+        .menu {
+            display: none;
+        }
 
         &.show-header {
             .logo {
