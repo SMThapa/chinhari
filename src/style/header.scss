@@ -70,6 +70,95 @@ nav {
 
     .hamburger-menu {
         display: none;
+
+        .hamburger {
+            position: relative;
+            z-index: 99;
+            height: 30px;
+            width: 30px;
+            cursor: pointer;
+
+            span,
+            span::before,
+            span::after {
+                background: var(--primary);
+                border-radius: 3px;
+                content: '';
+                position: absolute;
+                width: 30px;
+                height: 2px;
+                margin-top: 13px;
+
+                -webkit-transition: .3s ease-in-out;
+                -moz-transition: .3s ease-in-out;
+                -o-transition: .3s ease-in-out;
+                transition: .3s ease-in-out;
+            }
+
+            span::before {
+                margin-top: -12px;
+            }
+
+            span::after {
+                margin-top: 12px;
+            }
+
+            &.toggle span {
+                background: transparent;
+            }
+
+            &.toggle span::before {
+                margin-top: 0;
+
+                -webkit-transform: rotate(45deg);
+                -moz-transform: rotate(45deg);
+                -o-transform: rotate(45deg);
+                transform: rotate(45deg);
+            }
+
+            &.toggle span::after {
+                margin-top: 0;
+
+                -webkit-transform: rotate(-45deg);
+                -moz-transform: rotate(-45deg);
+                -o-transform: rotate(-45deg);
+                transform: rotate(-45deg);
+            }
+        }
+
+
+        .hamburger svg {
+            height: 30px;
+            width: 30px;
+            cursor: pointer;
+        }
+
+
+        .hamburger-menu-slide {
+            position: fixed;
+            top: 0;
+            left: 100%;
+            height: 100dvh;
+            width: 100vw;
+            background: white;
+            transition: all .5s cubic-bezier(0.27, 0, 0, 0.96);
+
+            &.toggle {
+                left: 0;
+            }
+
+            .menu-list {
+                height: 100%;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                font-size: 1.6rem;
+                text-transform: uppercase;
+                gap: 20px;
+                color: var(--primary);
+            }
+        }
     }
 
     @media (max-width: 500px) {
